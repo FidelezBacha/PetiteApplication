@@ -73,5 +73,10 @@ namespace PetiteApplication
             index = dataGridView1.CurrentCell.RowIndex;
             dataGridView1.Rows.RemoveAt(index);
         }
+
+        private void txtprenom_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

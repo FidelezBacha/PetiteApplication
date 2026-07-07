@@ -99,6 +99,7 @@
             txtprenom.Name = "txtprenom";
             txtprenom.Size = new Size(137, 23);
             txtprenom.TabIndex = 5;
+            txtprenom.TextChanged += txtprenom_TextChanged;
             // 
             // txtpostnom
             // 
